@@ -1,0 +1,8 @@
+[package]
+name = "display-join"
+version = "1.0.0"
+edition = "2021"
+description = "Display helper that renders iterables as a joined string"
+readme = "README.md"
+repository = "https://github.com/ozars/display-join"
+license = "MIT"
